@@ -1,0 +1,27 @@
+
+.nav-container{
+    display: flex;
+    justify-content: space-around;
+    background-color:black;
+    padding: 5px;
+    border:2px solid white;
+ }
+
+p{
+    color:white;
+}
+
+
+
+.nav-container1{
+    display: flex;
+    padding: 5px;
+    background-color: black;
+    color: white;
+ }
+
+.bi{
+    font-size: xx-large;
+    color:white;
+ }
+
